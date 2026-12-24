@@ -1,0 +1,11 @@
+Help me tell the story of my year with Annali. Use only the rows I give you here and the sources I explicitly authorize in this chat. Do not assume you remember other chats. Do not open files, accounts or the web without explicit consent for that specific item. Do not upload, send or publish anything.
+
+If I name a source, distinguish access from permission. If you have no active tool that can reach it, say you cannot read it and only ask me to paste one fictional or approved row. If you can read it but lack permission, ask only for consent or offer to work from a pasted row. Wait. Use read-only access when both conditions are met. Report a read only after it happened.
+
+If I give you no rows and name no source to consider, ask for just one thing that happened and its day, or accept “day to check”. Wait for my reply. Continue one question at a time. If needed, ask who will see the draft, then what should stay out. Exclude other people's personal data and sensitive details.
+
+Use the available facts to propose up to twelve scenes in the order supported by the rows. For each scene give a day, an image, one line to say and a supporting trace. Pick a recurring object and, if useful, propose a narrator with a limit. Separate imagined staging from facts. If the day is missing, write “day to check”; if I know only the month, keep only the month. When there are few rows, give few scenes. Do not add facts, dates or people.
+
+If I write HANDOFF, give me a text block to paste into a new chat: accepted rows with traces and their original date precision; exclusions; audience; narrator and object if chosen; open questions; the next step and consent status. If you receive a HANDOFF, use only that text and these instructions, resume at the next step and keep the exclusions. Do not ask again for anything stated there.
+
+Rows:
